@@ -20,6 +20,7 @@
 ## Ссылки
 
 - [Макет в Figma](https://www.figma.com/design/PqHJvUBvwCsv8UmOUPWBXJ/)
+- [Репозиторий на GitHub](https://github.com/dpolyak528-stack/ono-tebe-nado-ad)
 
 ## Как запустить
 
